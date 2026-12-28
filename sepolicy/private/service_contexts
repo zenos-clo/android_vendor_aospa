@@ -12,3 +12,6 @@ lineagehealth                               u:object_r:lineage_health_interface_
 
 # PIH
 pih_manager                                 u:object_r:pih_manager_service:s0
+
+# TrickyStore certificate post-processor
+trickystore_cert_processor.service        u:object_r:trickystore_cert_processor_service:s0
