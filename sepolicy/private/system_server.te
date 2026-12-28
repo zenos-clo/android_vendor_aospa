@@ -25,3 +25,6 @@ add_service(system_server, pih_manager_service);
 # Let system server set vbmeta prop and register TrickyStore cert post-processor
 set_prop(system_server, bootloader_prop)
 add_service(system_server, trickystore_cert_processor_service)
+
+# App Lock
+add_service(system_server, app_lock_service);

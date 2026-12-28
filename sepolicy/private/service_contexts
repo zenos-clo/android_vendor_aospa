@@ -15,3 +15,6 @@ pih_manager                                 u:object_r:pih_manager_service:s0
 
 # TrickyStore certificate post-processor
 trickystore_cert_processor.service        u:object_r:trickystore_cert_processor_service:s0
+
+# App Lock
+app_lock                                  u:object_r:app_lock_service:s0
